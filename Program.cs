@@ -816,7 +816,707 @@ if (difficulty == "1")
 }
 else if (difficulty == "2")
 {
+    while (valid == false)
+    {
+        Console.WriteLine("Wähle etwas aus! (1-4)");
+        theme = Console.ReadLine();
+        //Damit die Auswahl der Themen nicht nur die Nummer sagt sondern der Name, erstelle ich dafür eine If-Schleife.
+        if (theme == "1")
+        {
+            valid = true;
+            Console.WriteLine($"Du hast dich für Informatik entschieden. Na dann hoffe ich das du deine Module gut bearbeitest hast. Viel Erfolg!");
+        }
+        else if (theme == "2")
+        {
+            valid = true;
+            Console.WriteLine($"Du hast dich für Fusball entschieden. Na dann bist du ja Sportlich unterwegs. Viel erfolg!");
+        }
+        else if (theme == "3")
+        {
+            valid = true;
+            Console.WriteLine($"Du hast dich für Geografie entschieden. Ich hoffe du weisst viel über unsere Welt. Viel erfolg!");
+        }
+        else if (theme == "4")
+        {
+            valid = true;
+            Console.WriteLine($"Du hast dich für Chemie entschieden. Ich finde dieses Thema sehr kompliziert. Viel erfolg!");
+        }
+        else if (theme == "5")
+        {
+            valid = true;
+            Console.WriteLine("Du hast dich für Mathematik entschieden. Viel Spass beim Rechnen!");
+        }
+        else
+        {
+            Console.WriteLine("Ungültige eingabe. Versuche es bitte neu.");
+        }
+    }
 
+    //Erste Quizfrage Programmieren
+    Console.WriteLine();
+
+    // durch diese If schleife, kann man die frage am gewählten Thema anpassen.
+    if (theme == "1")
+    {
+        Console.WriteLine("Frage 1: Welche Aufgabe hat ein DNS-Server?");
+        Console.WriteLine("1. IP-Adressen vergeben");
+        Console.WriteLine("2. Domainnamen in IP-Adressen übersetzen");
+        Console.WriteLine("3. Dateien speichern");
+        Console.WriteLine("4. Viren entfernen");
+    }
+    else if (theme == "2")
+    {
+        Console.WriteLine("Frage 1: Welche Nation gewann die Fussball-Weltmeisterschaft 2014?");
+        Console.WriteLine("1. Argentinien");
+        Console.WriteLine("2. Brasilien");
+        Console.WriteLine("3. Deutschland");
+        Console.WriteLine("4. Spanien");
+    }
+    else if (theme == "3")
+    {
+        Console.WriteLine("Frage 1: Welcher Fluss fliesst durch Wien, Bratislava, Budapest und Belgrad?");
+        Console.WriteLine("1. Rhein");
+        Console.WriteLine("2. Donau");
+        Console.WriteLine("3. Seine");
+        Console.WriteLine("4. Themse");
+    }
+    else if (theme == "4")
+    {
+        Console.WriteLine("Frage 1: Welches chemische Symbol steht für Natrium?");
+        Console.WriteLine("1. N");
+        Console.WriteLine("2. Na");
+        Console.WriteLine("3. Ni");
+        Console.WriteLine("4. Ne");
+    }
+    else if (theme == "5")
+    {
+        Console.WriteLine("Frage 1: Wie viel sind 15 % von 240?");
+        Console.WriteLine("1. 24");
+        Console.WriteLine("2. 30");
+        Console.WriteLine("3. 36");
+        Console.WriteLine("4. 40");
+    }
+
+    //Wir brauchen eine Bool Variable zum Prüfen ob die antwort valide ist. Und auch eine Variable für alle antworten.
+    string answer = "";
+    bool validAnswer1 = false;
+    while (validAnswer1 == false)
+    {
+        //If - else schleife zum prüfen ob es korrekt ist. Zusammen mit eine While schleife damit es bei ungültige eingaben nochmals kommt.
+        Console.WriteLine("Antworte von 1-4!");
+        answer = Console.ReadLine();
+        if (answer == "2" && theme == "1")
+        {
+            Console.WriteLine("Korrekt! Yuhuu!");
+            points++;
+            validAnswer1 = true;
+        }
+        else if (answer == "3" && theme == "2")
+        {
+            Console.WriteLine("Korrekt! Yuhuu!");
+            points++;
+            validAnswer1 = true;
+        }
+        else if (answer == "2" && theme == "3")
+        {
+            Console.WriteLine("Korrekt! Yuhuu!");
+            points++;
+            validAnswer1 = true;
+        }
+        else if (answer == "2" && theme == "4")
+        {
+            Console.WriteLine("Korrekt! Yuhuu!");
+            points++;
+            validAnswer1 = true;
+        }
+        else if (answer == "3" && theme == "5")
+        {
+            Console.WriteLine("Korrekt! Yuhuu!");
+            points++;
+            validAnswer1 = true;
+        }
+        else if (answer == "1" || answer == "2" || answer == "3" || answer == "4")
+        {
+            Console.WriteLine("Leider falsch! Versuche es beim nächsten Mal.");
+            validAnswer1 = true;
+
+            // Die Lösungen nach der falsche Antwort
+            if (theme == "1")
+            {
+                Console.WriteLine("Die richtige Antwort war Nummer 1: Eine Programmiersprache");
+            }
+            else if (theme == "2")
+            {
+                Console.WriteLine("Die richtige Antwort war Nummer 1: Argentinien");
+            }
+            else if (theme == "3")
+            {
+                Console.WriteLine("Die richtige Antwort war die Nummer 2: Bern");
+            }
+            else if (theme == "4")
+            {
+                Console.WriteLine("Die richtige Antwort war die Nummer 4: W");
+            }
+            else if (theme == "5")
+            {
+                Console.WriteLine("Die richtige Antwort war die Nummer 1: 101");
+            }
+        }
+        //Frage Nummer 2
+        Console.WriteLine();
+        if (theme == "1")
+        {
+            Console.WriteLine("Frage Nummer 2: Was ist die Aufgabe eines DHCP-Servers?");
+            Console.WriteLine("1. Automatisch IP-Adressen an Geräte vergeben.");
+            Console.WriteLine("2. Webseiten erstellen.");
+            Console.WriteLine("3. Daten verschlüsseln.");
+            Console.WriteLine("4. Passwörter speichern.");
+        }
+        else if (theme == "2")
+        {
+            Console.WriteLine("Frage Nummer 2: Was bedeutet ein Hattrick im Fussball?");
+            Console.WriteLine("1. Drei Tore eines Spielers in einem Spiel");
+            Console.WriteLine("2. Drei gelbe Karten in einem Spiel");
+            Console.WriteLine("3. Drei gewonnene Zweikämpfe");
+            Console.WriteLine("4. Drei ausgeführte Eckbälle");
+        }
+        else if (theme == "3")
+        {
+            Console.WriteLine("Frage Nummer 2: Welches ist das flächenmässig grösste Land der Erde?");
+            Console.WriteLine("1. Kanada");
+            Console.WriteLine("2. China");
+            Console.WriteLine("3. Russland");
+            Console.WriteLine("4. USA");
+        }
+        else if (theme == "4")
+        {
+            Console.WriteLine("Frage Nummer 2: Wie nennt man den Übergang eines Stoffes vom flüssigen in den gasförmigen Zustand?");
+            Console.WriteLine("1. Kondensation");
+            Console.WriteLine("2. Erstarren");
+            Console.WriteLine("3. Verdampfen");
+            Console.WriteLine("4. Schmelzen");
+        }
+        else if (theme == "5")
+        {
+            Console.WriteLine("Frage Nummer 2: Welche Lösung hat die Gleichung (3x+7=22)?");
+            Console.WriteLine("1. 3");
+            Console.WriteLine("2. 5");
+            Console.WriteLine("3. 7");
+            Console.WriteLine("4. 9");
+        }
+
+        //Antwort von Frage Nummer 2 prüfen
+        bool validAnswer2 = false;
+        while (validAnswer2 == false)
+        {
+            //If - else schleife zum prüfen ob es korrekt ist. Zusammen mit eine While schleife damit es bei ungültige eingaben nochmals kommt.
+            Console.WriteLine("Antworte von 1-4!");
+            answer = Console.ReadLine();
+            if (answer == "2" && theme == "1")
+            {
+                Console.WriteLine("Korrekt! Yuhuu!");
+                points++;
+                validAnswer2 = true;
+            }
+            else if (answer == "1" && theme == "2")
+            {
+                Console.WriteLine("Korrekt! Yuhuu!");
+                points++;
+                validAnswer2 = true;
+            }
+            else if (answer == "3" && theme == "3")
+            {
+                Console.WriteLine("Korrekt! Yuhuu!");
+                points++;
+                validAnswer2 = true;
+            }
+            else if (answer == "3" && theme == "4")
+            {
+                Console.WriteLine("Korrekt! Yuhuu!");
+                points++;
+                validAnswer2 = true;
+            }
+            else if (answer == "2" && theme == "5")
+            {
+                Console.WriteLine("Korrekt! Yuhuu!");
+                points++;
+                validAnswer2 = true;
+            }
+            else if (answer == "1" || answer == "2" || answer == "3" || answer == "4")
+            {
+                Console.WriteLine("Leider falsch! Versuche es beim nächsten Mal.");
+                validAnswer2 = true;
+                if (theme == "1")
+                {
+                    Console.WriteLine("Die richtige Antwort ist die Nummer 1: Central Processing Unit");
+                }
+                else if (theme == "2")
+                {
+                    Console.WriteLine("Die richtige Antwort ist die Nummer 4: 11");
+                }
+                else if (theme == "3")
+                {
+                    Console.WriteLine("Die richtige Antwort ist die Nummer 3: Asien");
+                }
+                else if (theme == "4")
+                {
+                    Console.WriteLine("Die richtige Antwort ist die Nummer 4: H₂O");
+                }
+                else if (theme == "5")
+                {
+                    Console.WriteLine("Die richtige Antwort war die Nummer 2: 30 CHF");
+                }
+            }
+            else
+            {
+                Console.WriteLine("Ungültige Antwort, versuche es nochmals.");
+            }
+        }
+
+        // Frage Nummer 3
+        Console.WriteLine();
+        if (theme == "1")
+        {
+            Console.WriteLine("Frage Nummer 3: Was ist eine Variable?");
+            Console.WriteLine("1. Ein Speicherplatz für Daten");
+            Console.WriteLine("2. Ein Computerbildschirm");
+            Console.WriteLine("3. Ein Internetbrowser");
+            Console.WriteLine("4. Eine Schleife");
+        }
+        else if (theme == "2")
+        {
+            Console.WriteLine("Frage Nummer 3: Wie lange dauert ein normales Fussballspiel ohne Nachspielzeit?");
+            Console.WriteLine("1. 80 Minuten");
+            Console.WriteLine("2. 90 Minuten");
+            Console.WriteLine("3. 100 Minuten");
+            Console.WriteLine("4. 45 Minuten");
+        }
+        else if (theme == "3")
+        {
+            Console.WriteLine("Frage Nummer 3: Welcher ist der längste Fluss der Welt?");
+            Console.WriteLine("1. Nil");
+            Console.WriteLine("2. Rhein");
+            Console.WriteLine("3. Themse");
+            Console.WriteLine("4. Reus");
+        }
+        else if (theme == "4")
+        {
+            Console.WriteLine("Frage Nummer 3: Wie viele Protonen hat ein Wasserstoffatom?");
+            Console.WriteLine("1. 1");
+            Console.WriteLine("2. 2");
+            Console.WriteLine("3. 3");
+            Console.WriteLine("4. keine");
+        }
+        else if (theme == "5")
+        {
+            Console.WriteLine("Frage Nummer 3: Rechne: 1/3 + 1/4");
+            Console.WriteLine("1. 0.7");
+            Console.WriteLine("2. 3/4");
+            Console.WriteLine("3. 2/7");
+            Console.WriteLine("4. 2/3");
+        }
+
+
+        //Antwort von Frage Nummer 3 prüfen
+        bool validAnswer3 = false;
+        while (validAnswer3 == false)
+        {
+            //If - else schleife zum prüfen ob es korrekt ist. Zusammen mit eine While schleife damit es bei ungültige eingaben nochmals kommt.
+            Console.WriteLine("Antworte von 1-4!");
+            answer = Console.ReadLine();
+            if (answer == "1" && theme == "1")
+            {
+                Console.WriteLine("Korrekt! Yuhuu!");
+                points++;
+                validAnswer3 = true;
+            }
+            else if (answer == "2" && theme == "2")
+            {
+                Console.WriteLine("Korrekt! Yuhuu!");
+                points++;
+                validAnswer3 = true;
+            }
+            else if (answer == "1" && theme == "3")
+            {
+                Console.WriteLine("Korrekt! Yuhuu!");
+                points++;
+                validAnswer3 = true;
+            }
+            else if (answer == "1" && theme == "4")
+            {
+                Console.WriteLine("Korrekt! Yuhuu!");
+                points++;
+                validAnswer3 = true;
+            }
+            else if (answer == "2" && theme == "5")
+            {
+                Console.WriteLine("Korrekt! Yuhuu!");
+                points++;
+                validAnswer3 = true;
+            }
+            else if (answer == "1" || answer == "2" || answer == "3" || answer == "4")
+            {
+                Console.WriteLine("Leider falsch! Versuche es beim nächsten Mal.");
+                validAnswer3 = true;
+                if (theme == "1")
+                {
+                    Console.WriteLine("Die richtige Antwort war die Nummer 1: Ein Speicherplatz für Daten.");
+                }
+                else if (theme == "2")
+                {
+                    Console.WriteLine("Die richtige Antwort ist die Nummer 2: 90 Minuten.");
+                }
+                else if (theme == "3")
+                {
+                    Console.WriteLine("Die richtige Antwort ist die Nummer 1: Nil");
+                }
+                else if (theme == "4")
+                {
+                    Console.WriteLine("Die richtige Antwort ist die Nummer 1: 1 Wasserstoffatom");
+                }
+                else if (theme == "5")
+                {
+                    Console.WriteLine("Die richtige Antwort ist die Nummer 2: 3/4");
+                }
+            }
+            else
+            {
+                Console.WriteLine("Ungültige Antwort, versuche es nochmals.");
+            }
+        }
+
+        // Frage Nummer 4
+        Console.WriteLine();
+        if (theme == "1")
+        {
+            Console.WriteLine("Frage Nummer 4: Was bedeutet HTML?");
+            Console.WriteLine("1. Hyper Tool Metal Language");
+            Console.WriteLine("2. High Technology Machine Language");
+            Console.WriteLine("3. Home Tool Management Language");
+            Console.WriteLine("4. HyperText Markup Language");
+        }
+        else if (theme == "2")
+        {
+            Console.WriteLine("Frage Nummer 4: Wie nennt man drei Tore eines Spielers in einem Spiel?");
+            Console.WriteLine("1.  Hattrick");
+            Console.WriteLine("2. Triple Pass");
+            Console.WriteLine("3. Supergoal");
+            Console.WriteLine("4. Foottrick");
+        }
+        else if (theme == "3")
+        {
+            Console.WriteLine("Frage Nummer 4: Wie viele Kontinente gibt es im üblichen Kontinente-Modell?");
+            Console.WriteLine("1. fünf");
+            Console.WriteLine("2. sechs");
+            Console.WriteLine("3. sieben");
+            Console.WriteLine("4. acht");
+        }
+        else if (theme == "4")
+        {
+            Console.WriteLine("Frage Nummer 4: Welches Gas brauchen Menschen zum Atmen?");
+            Console.WriteLine("1. Stickstoff");
+            Console.WriteLine("2. Sauerstoff");
+            Console.WriteLine("3. Helium");
+            Console.WriteLine("4. Wasserdampf");
+        }
+        else if (theme == "5")
+        {
+            Console.WriteLine("Frage Nummer 4: Löse nach x auf: 3x + 5 = 20");
+            Console.WriteLine("1. 20");
+            Console.WriteLine("2. 3");
+            Console.WriteLine("3. 15");
+            Console.WriteLine("4. 5");
+        }
+
+        //Antwort von Frage Nummer 4 prüfen
+        bool validAnswer4 = false;
+        while (validAnswer4 == false)
+        {
+            //If - else schleife zum prüfen ob es korrekt ist. Zusammen mit eine While schleife damit es bei ungültige eingaben nochmals kommt.
+            Console.WriteLine("Antworte von 1-4!");
+            answer = Console.ReadLine();
+            if (answer == "4" && theme == "1")
+            {
+                Console.WriteLine("Korrekt! Yuhuu!");
+                points++;
+                validAnswer4 = true;
+            }
+            else if (answer == "1" && theme == "2")
+            {
+                Console.WriteLine("Korrekt! Yuhuu!");
+                points++;
+                validAnswer4 = true;
+            }
+            else if (answer == "3" && theme == "3")
+            {
+                Console.WriteLine("Korrekt! Yuhuu!");
+                points++;
+                validAnswer4 = true;
+            }
+            else if (answer == "2" && theme == "4")
+            {
+                Console.WriteLine("Korrekt! Yuhuu!");
+                points++;
+                validAnswer4 = true;
+            }
+            else if (answer == "4" && theme == "5")
+            {
+                Console.WriteLine("Korrekt! Yuhuu!");
+                points++;
+                validAnswer4 = true;
+            }
+            else if (answer == "1" || answer == "2" || answer == "3" || answer == "4")
+            {
+                Console.WriteLine("Leider falsch! Versuche es beim nächsten Mal.");
+                validAnswer4 = true;
+
+                if (theme == "1")
+                {
+                    Console.WriteLine("Die richtige Antwort war die Nummer 4: HyperText Markup Language");
+                }
+                else if (theme == "2")
+                {
+                    Console.WriteLine("Die richtige Antwort ist die Nummer 1: Hattrick");
+                }
+                else if (theme == "3")
+                {
+                    Console.WriteLine("Die richtige Antwort ist die Nummer 3: Sieben");
+                }
+                else if (theme == "4")
+                {
+                    Console.WriteLine("Die richtige Antwort ist die Nummer 2: Sauerstoff");
+                }
+                else if (theme == "5")
+                {
+                    Console.WriteLine("Die richtige Antwort ist die Nummer 4: 5");
+                }
+            }
+            else
+            {
+                Console.WriteLine("Ungültige Antwort, versuche es nochmals.");
+            }
+        }
+
+        // Frage Nummer 5
+        Console.WriteLine();
+        if (theme == "1")
+        {
+            Console.WriteLine("Frage Nummer 5: Was macht eine Schleife in der Programmierung?");
+            Console.WriteLine("1. Sie löscht das Programm");
+            Console.WriteLine("2. Sie wiederholt Anweisungen");
+            Console.WriteLine("3. Sie startet den Computer neu");
+            Console.WriteLine("4. Sie geben dir einen Virus");
+        }
+        else if (theme == "2")
+        {
+            Console.WriteLine("Frage Nummer 5: Welche Karte bedeutet, dass ein Spieler vom Platz muss?");
+            Console.WriteLine("1.  Gelbe Karte");
+            Console.WriteLine("2. Grüne Karte");
+            Console.WriteLine("3. Rote Karte");
+            Console.WriteLine("4. Weisse Karte");
+        }
+        else if (theme == "3")
+        {
+            Console.WriteLine("Frage Nummer 5: Welches Land hat die Form eines Stiefels?");
+            Console.WriteLine("1. Spanien");
+            Console.WriteLine("2. Frankreich");
+            Console.WriteLine("3. Portugal");
+            Console.WriteLine("4. Italien");
+        }
+        else if (theme == "4")
+        {
+            Console.WriteLine("Frage Nummer 5: Wie lautet das chemische Symbol für Gold?");
+            Console.WriteLine("1. Go");
+            Console.WriteLine("2. Gd");
+            Console.WriteLine("3. Au");
+            Console.WriteLine("4. Ac");
+        }
+        else if (theme == "5")
+        {
+            Console.WriteLine("Frage Nummer 5: Ein Rechteck ist 8cm lang und 5cm breit. Wie gross ist die Fläche?");
+            Console.WriteLine("1. 40cm²");
+            Console.WriteLine("2. 40cm");
+            Console.WriteLine("3. 40cm³");
+            Console.WriteLine("4. 40m");
+        }
+
+        //Antwort von Frage Nummer 5 prüfen
+        bool validAnswer5 = false;
+        while (validAnswer5 == false)
+        {
+            //If - else schleife zum prüfen ob es korrekt ist. Zusammen mit eine While schleife damit es bei ungültige eingaben nochmals kommt.
+            Console.WriteLine("Antworte von 1-4!");
+            answer = Console.ReadLine();
+            if (answer == "2" && theme == "1")
+            {
+                Console.WriteLine("Korrekt! Yuhuu!");
+                points++;
+                validAnswer5 = true;
+            }
+            else if (answer == "3" && theme == "2")
+            {
+                Console.WriteLine("Korrekt! Yuhuu!");
+                points++;
+                validAnswer5 = true;
+            }
+            else if (answer == "4" && theme == "3")
+            {
+                Console.WriteLine("Korrekt! Yuhuu!");
+                points++;
+                validAnswer5 = true;
+            }
+            else if (answer == "3" && theme == "4")
+            {
+                Console.WriteLine("Korrekt! Yuhuu!");
+                points++;
+                validAnswer5 = true;
+            }
+            else if (answer == "1" && theme == "5")
+            {
+                Console.WriteLine("Korrekt! Yuhuu!");
+                points++;
+                validAnswer5 = true;
+            }
+            else if (answer == "1" || answer == "2" || answer == "3" || answer == "4")
+            {
+                Console.WriteLine("Leider falsch! Versuche es beim nächsten Mal.");
+                validAnswer5 = true;
+
+                if (theme == "1")
+                {
+                    Console.WriteLine("Die richtige Antwort war die Nummer 2: Sie wiederholt Anweisungen");
+                }
+                else if (theme == "2")
+                {
+                    Console.WriteLine("Die richtige Antwort ist die Nummer 3: Rote Karte");
+                }
+                else if (theme == "3")
+                {
+                    Console.WriteLine("Die richtige Antwort ist die Nummer 4: Italien");
+                }
+                else if (theme == "4")
+                {
+                    Console.WriteLine("Die richtige Antwort ist die Nummer 3: Au");
+                }
+                else if (theme == "5")
+                {
+                    Console.WriteLine("Die richtige Antwort ist die Nummer 1: 40cm");
+                }
+                else
+                {
+                    Console.WriteLine("Ungültige Antwort, versuche es nochmals.");
+                }
+            }
+        }
+
+        // Frage Nummer 6 (Mehrere Antworten)
+        Console.WriteLine();
+        if (theme == "1")
+        {
+            Console.WriteLine("Frage Nummer 6 (Mehrere Antworten Bsp: 1,2): Welche Programmiersprachen gibt es?");
+            Console.WriteLine("1. C#");
+            Console.WriteLine("2. Python");
+            Console.WriteLine("3. HTML");
+            Console.WriteLine("4. Windows");
+        }
+        else if (theme == "2")
+        {
+            Console.WriteLine("Frage Nummer 6 (Mehrere Antworten Bsp: 1,2): Welche Positionen gibt es im Fussball?");
+            Console.WriteLine("1. Torwart");
+            Console.WriteLine("2. Schiedsrichter");
+            Console.WriteLine("3. Stürmer");
+            Console.WriteLine("4. Verteidiger");
+        }
+        else if (theme == "3")
+        {
+            Console.WriteLine("Frage Nummer 6 (Mehrere Antworten Bsp: 1,2): Welche Länder liegen in Europa?");
+            Console.WriteLine("1. Japan");
+            Console.WriteLine("2. Türkei");
+            Console.WriteLine("3. Portugal");
+            Console.WriteLine("4. Italien");
+        }
+        else if (theme == "4")
+        {
+            Console.WriteLine("Frage Nummer 6 (Mehrere Antworten Bsp: 1,2): Welche Stoffe sind chemische Elemente?");
+            Console.WriteLine("1. Sauerstoff");
+            Console.WriteLine("2. Wasser");
+            Console.WriteLine("3. Luft");
+            Console.WriteLine("4. Gold");
+        }
+        else if (theme == "5")
+        {
+            Console.WriteLine("Frage Nummer 6 (Mehrere Antworten Bsp: 1,2): Welche Zahlen sind gerade?");
+            Console.WriteLine("1. 2²");
+            Console.WriteLine("2. 10");
+            Console.WriteLine("3. 9");
+            Console.WriteLine("4. 4");
+        }
+
+        //Antwort von Frage Nummer 6 prüfen
+        bool validAnswer6 = false;
+        while (validAnswer6 == false)
+        {
+            //If - else schleife zum prüfen ob es korrekt ist. Zusammen mit eine While schleife damit es bei ungültige eingaben nochmals kommt.
+            Console.WriteLine("Antworte von 1-4!");
+            answer = Console.ReadLine();
+            if (answer == "1,2,3" && theme == "1")
+            {
+                Console.WriteLine("Korrekt! Yuhuu!");
+                points++;
+                validAnswer6 = true;
+            }
+            else if (answer == "1,3,4" && theme == "2")
+            {
+                Console.WriteLine("Korrekt! Yuhuu!");
+                points++;
+                validAnswer6 = true;
+            }
+            else if (answer == "3,4" && theme == "3")
+            {
+                Console.WriteLine("Korrekt! Yuhuu!");
+                points++;
+                validAnswer6 = true;
+            }
+            else if (answer == "1,4" && theme == "4")
+            {
+                Console.WriteLine("Korrekt! Yuhuu!");
+                points++;
+                validAnswer6 = true;
+            }
+            else if (answer == "1,2,4" && theme == "5")
+            {
+                Console.WriteLine("Korrekt! Yuhuu!");
+                points++;
+                validAnswer6 = true;
+            }
+            else
+            {
+                Console.WriteLine("Leider falsch! Versuche es beim nächsten Mal. Schaue ob deine Antwort oder deine Eingabe nicht richtig ist!");
+                validAnswer6 = true;
+
+                if (theme == "1")
+                {
+                    Console.WriteLine("Die richtige Antwort waren die Nummern 1, 2 und 3");
+                }
+                else if (theme == "2")
+                {
+                    Console.WriteLine("Die richtige Antwort waren die Nummern 1, 3 und 4");
+                }
+                else if (theme == "3")
+                {
+                    Console.WriteLine("Die richtige Antwort waren Nummern 3 und 4");
+                }
+                else if (theme == "4")
+                {
+                    Console.WriteLine("Die richtige Antwort waren Nummern 1 und 4");
+                }
+                else if (theme == "5")
+                {
+                    Console.WriteLine("Die richtige Antwort waren die Nummern 1, 2 und 4");
+                }
+            }
+        }
+    }
 }
 else if (difficulty == "3")
 {
