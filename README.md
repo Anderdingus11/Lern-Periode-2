@@ -83,6 +83,17 @@ Zuerst programmiere ich eine einfache Version. Danach möchte ich neue Funktione
 - Dann habe ich gemerkt, dass mein Programm sehr viele Fehler hatte, also habe ich nach allen Fehler die nach dem Experiment geschehen sind und ich habe sie erhoben.
 
 ## Abreitspakete nächstes Mal
-- [ ] Die Erklärungen der Antworten vollständig beenden für die einfache Stufe.
-- [ ] Ich vervollständige alle Erklärungen der Lösungen aus der mittleren Stufe.
-- [ ] Ich Programmiere die schwere Stufe meines Projektes. Ich folge das gleiche Prinzip wie bei der einfache Stufe.
+- [x] Die Erklärungen der Antworten vollständig beenden für die einfache Stufe.
+- [x] Ich kontrolliere meine Schreibfehler und schaue ob alle Erklärungen nachvollziehbar sind und Fehlerlos geschrieben wurden. Dabei kontrolliere ich nach Fehler und Unklarheiten in meinem Code.
+- [ ] Ich vervollständige alle Erklärungen der Lösungen aus der mittleren Stufe. Ich Programmiere die schwere Stufe meines Projektes. Ich folge das gleiche Prinzip wie bei der einfache Stufe.
+
+## Zusammenfassung 04.12.2026
+- Ich habe heute die Erklärungen für alle Lösungen aus die Einfache Stufe geschrieben, jetzt kannst du nach Falsche Antworten eine Lösung bekommen und dann selber aussuchen ob man sie dir erklären soll oder nicht.
+- Danach habe ich alle meine Erklärungen durchgeschaut und versucht, alle meine Fehler zu finden und korrigieren.
+- Danach habe ich das Code im Allgemeinen analysiert, zum sehen ob es noch manche Sachen fehlen, oder ob es logische Fehler gibt.
+
+## Arbeitspakete nächstes Mal
+- [ ] Ich Gestallte die Schwere Stufe meines Projektes mit dem gleichen Prinzip und Struktur wie die einfache und mittlere Stufe.
+- [ ] Ich implementiere alle Fragen. Sie sollten schwer sein zu beantworten.
+- [ ] Ich Codiere alle Lösungen auf die Fragen. Also wenn man etwas falsch beantworten, wird es dir eine Lösung zeigen.
+- [ ] Wenn man etwas falsch beantwortet soll man die Möglichkeit haben, nach einer Erklärung bitten zu können.
