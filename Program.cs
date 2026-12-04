@@ -254,7 +254,52 @@ if (difficulty == "1")
                         Console.WriteLine();
                         Console.WriteLine("Ungültige Antwort, versuche es erneut");
                     }
-
+                }
+                else if (theme == "4")
+                {
+                    Console.WriteLine();
+                    Console.WriteLine("Willst du eine Erklärung dafür? (ja/nein)");
+                    string explanation = Console.ReadLine();
+                    if (explanation == "ja")
+                    {
+                        Console.WriteLine();
+                        Console.WriteLine("Das chemische Symbol für Wasserstoff ist W.");
+                        validExplanation1 = true;
+                    }
+                    else if (explanation == "nein")
+                    {
+                        Console.WriteLine();
+                        Console.WriteLine("Gut, dann machen wir weiter");
+                        validExplanation1 = true;
+                    }
+                    else
+                    {
+                        Console.WriteLine();
+                        Console.WriteLine("Ungültige Antwort, versuche es erneut");
+                    }
+                }
+                else if (theme == "5")
+                {
+                    Console.WriteLine();
+                    Console.WriteLine("Willst du eine Erklärung dafür? (ja/nein)");
+                    string explanation = Console.ReadLine();
+                    if (explanation == "ja")
+                    {
+                        Console.WriteLine();
+                        Console.WriteLine("Du musst zuerst die 2 und 28 zusammen multiplizieren, und danach das Resultat mit 45 addieren. Das gibt 101.");
+                        validExplanation1 = true;
+                    }
+                    else if (explanation == "nein")
+                    {
+                        Console.WriteLine();
+                        Console.WriteLine("Gut, dann machen wir weiter");
+                        validExplanation1 = true;
+                    }
+                    else
+                    {
+                        Console.WriteLine();
+                        Console.WriteLine("Ungültige Antwort, versuche es erneut");
+                    }
                 }
             }
         }
@@ -362,6 +407,127 @@ if (difficulty == "1")
                 {
                     Console.WriteLine("Die richtige Antwort war die Nummer 2: 30 CHF");
                 }
+
+                // Lösung erklären.
+                bool validExplanation2 = false;
+                while (validExplanation2 == false)
+                {
+                    if (theme == "1")
+                    {
+                        Console.WriteLine();
+                        Console.WriteLine("Willst du eine Erklärung dafür? (ja/nein)");
+                        string explanation = Console.ReadLine();
+                        if (explanation == "ja")
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("CPU ist eine Abkürzung für Central Processing Unit. Er ist der Prozessor des Computers.");
+                            validExplanation2 = true;
+                        }
+                        else if (explanation == "nein")
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Gut, dann machen wir weiter");
+                            validExplanation2 = true;
+                        }
+                        else
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Ungültige Antwort, versuche es erneut.");
+                        }
+                    }
+                    else if (theme == "2")
+                    {
+                        Console.WriteLine();
+                        Console.WriteLine("Willst du eine Erklärung dafür? (ja/nein)");
+                        string explanation = Console.ReadLine();
+                        if (explanation == "ja")
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Eine Fussballmannschaft begint mit 11 Spielern auf dem Feld, nur wenn sie Rote Karten bekommen, werden sie weniger.");
+                            validExplanation2 = true;
+                        }
+                        else if (explanation == "nein")
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Gut, dann machen wir weiter");
+                            validExplanation2 = true;
+                        }
+                        else
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Ungültige Antwort, versuche es erneut");
+                        }
+                    }
+                    else if (theme == "3")
+                    {
+                        Console.WriteLine();
+                        Console.WriteLine("Willst du eine Erklärung dafür? (ja/nein)");
+                        string explanation = Console.ReadLine();
+                        if (explanation == "ja")
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Asien ist grösser als Europa, Amerika und Afrika. Es besitzt auch manche der grössten Länder und meist bewohnte Gebiete der Welt.");
+                            validExplanation2 = true;
+                        }
+                        else if (explanation == "nein")
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Gut, dann machen wir weiter");
+                            validExplanation2 = true;
+                        }
+                        else
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Ungültige Antwort, versuche es erneut");
+                        }
+                    }
+                    else if (theme == "4")
+                    {
+                        Console.WriteLine();
+                        Console.WriteLine("Willst du eine Erklärung dafür? (ja/nein)");
+                        string explanation = Console.ReadLine();
+                        if (explanation == "ja")
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Die chemische Formel für Wasser ist H₂O. Für Wasser braucht man Wasserstoff und Sauerstoff.");
+                            validExplanation2 = true;
+                        }
+                        else if (explanation == "nein")
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Gut, dann machen wir weiter");
+                            validExplanation2 = true;
+                        }
+                        else
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Ungültige Antwort, versuche es erneut");
+                        }
+                    }
+                    else if (theme == "5")
+                    {
+                        Console.WriteLine();
+                        Console.WriteLine("Willst du eine Erklärung dafür? (ja/nein)");
+                        string explanation = Console.ReadLine();
+                        if (explanation == "ja")
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Man kann hier die 150 durch 100 rechnen, und dann dieses Resultat mit 20 multiplizieren. Das ergibt 30.");
+                            validExplanation2 = true;
+                        }
+                        else if (explanation == "nein")
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Gut, dann machen wir weiter");
+                            validExplanation2 = true;
+                        }
+                        else
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Ungültige Antwort, versuche es erneut");
+                        }
+                    }
+                }
             }
             else
             {
@@ -407,7 +573,7 @@ if (difficulty == "1")
         {
             Console.WriteLine("Frage Nummer 3: Rechne: 1/3 + 1/4");
             Console.WriteLine("1. 0.7");
-            Console.WriteLine("2. 3/4");
+            Console.WriteLine("2. 7/12");
             Console.WriteLine("3. 2/7");
             Console.WriteLine("4. 2/3");
         }
@@ -472,7 +638,128 @@ if (difficulty == "1")
                 }
                 else if (theme == "5")
                 {
-                    Console.WriteLine("Die richtige Antwort ist die Nummer 2: 3/4");
+                    Console.WriteLine("Die richtige Antwort ist die Nummer 2: 7/12");
+                }
+
+                // Lösung erklären.
+                bool validExplanation3 = false;
+                while (validExplanation3 == false)
+                {
+                    if (theme == "1")
+                    {
+                        Console.WriteLine();
+                        Console.WriteLine("Willst du eine Erklärung dafür? (ja/nein)");
+                        string explanation = Console.ReadLine();
+                        if (explanation == "ja")
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Stell dir eine Variable als ein Container vor, in dem du etwas reinmachen kannst. Die Daten müssen aber zum Thema passen (string, int, double, bool).");
+                            validExplanation3 = true;
+                        }
+                        else if (explanation == "nein")
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Gut, dann machen wir weiter");
+                            validExplanation3 = true;
+                        }
+                        else
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Ungültige Antwort, versuche es erneut.");
+                        }
+                    }
+                    else if (theme == "2")
+                    {
+                        Console.WriteLine();
+                        Console.WriteLine("Willst du eine Erklärung dafür? (ja/nein)");
+                        string explanation = Console.ReadLine();
+                        if (explanation == "ja")
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Ohne Verlängerung, geht ein Fussballturnier etwa 90 Minuten lang.Es sind 45 Minuten Spielen, 15 Minuten Pause und dann wieder 45 Minuten spielen. ");
+                            validExplanation3 = true;
+                        }
+                        else if (explanation == "nein")
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Gut, dann machen wir weiter");
+                            validExplanation3 = true;
+                        }
+                        else
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Ungültige Antwort, versuche es erneut");
+                        }
+                    }
+                    else if (theme == "3")
+                    {
+                        Console.WriteLine();
+                        Console.WriteLine("Willst du eine Erklärung dafür? (ja/nein)");
+                        string explanation = Console.ReadLine();
+                        if (explanation == "ja")
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Der Nile River ist der Längste Fluss auf der Welt, mit eine Länge von 6'650 Kilometer.");
+                            validExplanation3 = true;
+                        }
+                        else if (explanation == "nein")
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Gut, dann machen wir weiter");
+                            validExplanation3 = true;
+                        }
+                        else
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Ungültige Antwort, versuche es erneut");
+                        }
+                    }
+                    else if (theme == "4")
+                    {
+                        Console.WriteLine();
+                        Console.WriteLine("Willst du eine Erklärung dafür? (ja/nein)");
+                        string explanation = Console.ReadLine();
+                        if (explanation == "ja")
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Im Periodensyststem kann man sehen das ein Wasserstoffatom je ein Proton und ein Elektron hat.");
+                            validExplanation3 = true;
+                        }
+                        else if (explanation == "nein")
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Gut, dann machen wir weiter");
+                            validExplanation3 = true;
+                        }
+                        else
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Ungültige Antwort, versuche es erneut");
+                        }
+                    }
+                    else if (theme == "5")
+                    {
+                        Console.WriteLine();
+                        Console.WriteLine("Willst du eine Erklärung dafür? (ja/nein)");
+                        string explanation = Console.ReadLine();
+                        if (explanation == "ja")
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Um 1/3 mit 1/4 addieren zu können, muss man zuerst beide Nenner auf eine Zahl bringen. Das ist dann 4/12 + 3/12 = 7/12 ");
+                            validExplanation3 = true;
+                        }
+                        else if (explanation == "nein")
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Gut, dann machen wir weiter");
+                            validExplanation3 = true;
+                        }
+                        else
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Ungültige Antwort, versuche es erneut");
+                        }
+                    }
                 }
             }
             else
