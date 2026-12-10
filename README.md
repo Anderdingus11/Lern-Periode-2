@@ -85,7 +85,7 @@ Zuerst programmiere ich eine einfache Version. Danach möchte ich neue Funktione
 ## Abreitspakete nächstes Mal
 - [x] Die Erklärungen der Antworten vollständig beenden für die einfache Stufe.
 - [x] Ich kontrolliere meine Schreibfehler und schaue ob alle Erklärungen nachvollziehbar sind und Fehlerlos geschrieben wurden. Dabei kontrolliere ich nach Fehler und Unklarheiten in meinem Code.
-- [ ] Ich vervollständige alle Erklärungen der Lösungen aus der mittleren Stufe. Ich Programmiere die schwere Stufe meines Projektes. Ich folge das gleiche Prinzip wie bei der einfache Stufe.
+- [x] Ich vervollständige alle Erklärungen der Lösungen aus der mittleren Stufe.
 
 ## Zusammenfassung 04.12.2026
 - Ich habe heute die Erklärungen für alle Lösungen aus die Einfache Stufe geschrieben, jetzt kannst du nach Falsche Antworten eine Lösung bekommen und dann selber aussuchen ob man sie dir erklären soll oder nicht.
@@ -93,7 +93,6 @@ Zuerst programmiere ich eine einfache Version. Danach möchte ich neue Funktione
 - Danach habe ich das Code im Allgemeinen analysiert, zum sehen ob es noch manche Sachen fehlen, oder ob es logische Fehler gibt.
 
 ## Arbeitspakete nächstes Mal
-- [ ] Ich Gestallte die Schwere Stufe meines Projektes mit dem gleichen Prinzip und Struktur wie die einfache und mittlere Stufe.
-- [ ] Ich implementiere alle Fragen. Sie sollten schwer sein zu beantworten.
-- [ ] Ich Codiere alle Lösungen auf die Fragen. Also wenn man etwas falsch beantworten, wird es dir eine Lösung zeigen.
-- [ ] Wenn man etwas falsch beantwortet soll man die Möglichkeit haben, nach einer Erklärung bitten zu können.
+- [ ] Ich erledige halb - Erledigte Arbeitspakete, die entstanden sind, als mein Laptop einmal kein Akku mehr hatte und das Programm nicht gespeichert hat.
+- [ ] Ich suche nach Schreibfehler in meinem Code. Ich schaue alle Fragen, mögliche Antworten, Lösungen und Begründungen durch, und korrigiere alle Schreibfehler. (Das geht etwa 2 Arbeitspakete.)
+- [ ] Ich mache letzte Modifizierungen an meinem Programm, bevor ich es dann zum letztes Mal austeste.
