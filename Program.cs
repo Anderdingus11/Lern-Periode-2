@@ -873,6 +873,127 @@ if (difficulty == "1")
                 {
                     Console.WriteLine("Die richtige Antwort ist die Nummer 4: 5");
                 }
+
+                // Lösung erklären.
+                bool validExplanation4 = false;
+                while (validExplanation4 == false)
+                {
+                    if (theme == "1")
+                    {
+                        Console.WriteLine();
+                        Console.WriteLine("Willst du eine Erklärung dafür? (ja/nein)");
+                        string explanation = Console.ReadLine();
+                        if (explanation == "ja")
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("HTML ist eine Abkürzung für HyperText Markup Language.");
+                            validExplanation4 = true;
+                        }
+                        else if (explanation == "nein")
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Gut, dann machen wir weiter");
+                            validExplanation4 = true;
+                        }
+                        else
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Ungültige Antwort, versuche es erneut.");
+                        }
+                    }
+                    else if (theme == "2")
+                    {
+                        Console.WriteLine();
+                        Console.WriteLine("Willst du eine Erklärung dafür? (ja/nein)");
+                        string explanation = Console.ReadLine();
+                        if (explanation == "ja")
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Wenn ein Spieler in einem Fussballspiel 3 Tore schiesst, nennt man das ein Hattrick");
+                            validExplanation4 = true;
+                        }
+                        else if (explanation == "nein")
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Gut, dann machen wir weiter");
+                            validExplanation4 = true;
+                        }
+                        else
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Ungültige Antwort, versuche es erneut");
+                        }
+                    }
+                    else if (theme == "3")
+                    {
+                        Console.WriteLine();
+                        Console.WriteLine("Willst du eine Erklärung dafür? (ja/nein)");
+                        string explanation = Console.ReadLine();
+                        if (explanation == "ja")
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Im üblichen Kontinente-Modell sind sieben Kontinente abgebildet.");
+                            validExplanation4 = true;
+                        }
+                        else if (explanation == "nein")
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Gut, dann machen wir weiter");
+                            validExplanation4 = true;
+                        }
+                        else
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Ungültige Antwort, versuche es erneut");
+                        }
+                    }
+                    else if (theme == "4")
+                    {
+                        Console.WriteLine();
+                        Console.WriteLine("Willst du eine Erklärung dafür? (ja/nein)");
+                        string explanation = Console.ReadLine();
+                        if (explanation == "ja")
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Unsere Lungen brauchen Sauerstoff zum Atmen. Sauerstoff ist ein Gas, der überall auf der Luft ist.");
+                            validExplanation4 = true;
+                        }
+                        else if (explanation == "nein")
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Gut, dann machen wir weiter");
+                            validExplanation4 = true;
+                        }
+                        else
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Ungültige Antwort, versuche es erneut");
+                        }
+                    }
+                    else if (theme == "5")
+                    {
+                        Console.WriteLine();
+                        Console.WriteLine("Willst du eine Erklärung dafür? (ja/nein)");
+                        string explanation = Console.ReadLine();
+                        if (explanation == "ja")
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Zuerst nimmst du das 5 aus der linke Seite weg (-5). Danach hast du 3x und 15, also musst du durch drei rechnen, was dann x = 5 ergibt.");
+                            validExplanation4 = true;
+                        }
+                        else if (explanation == "nein")
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Gut, dann machen wir weiter");
+                            validExplanation4 = true;
+                        }
+                        else
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Ungültige Antwort, versuche es erneut");
+                        }
+                    }
+                }
             }
             else
             {
@@ -989,6 +1110,127 @@ if (difficulty == "1")
                 {
                     Console.WriteLine("Ungültige Antwort, versuche es nochmals.");
                 }
+
+                // Lösung erklären.
+                bool validExplanation3 = false;
+                while (validExplanation3 == false)
+                {
+                    if (theme == "1")
+                    {
+                        Console.WriteLine();
+                        Console.WriteLine("Willst du eine Erklärung dafür? (ja/nein)");
+                        string explanation = Console.ReadLine();
+                        if (explanation == "ja")
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Eine Schleife in einem Code, sind wie Anweisungen die einem Code, jenachdem wie du es programmiert hast, immer wieder wiederholt werden.");
+                            validExplanation3 = true;
+                        }
+                        else if (explanation == "nein")
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Gut, dann machen wir weiter");
+                            validExplanation3 = true;
+                        }
+                        else
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Ungültige Antwort, versuche es erneut.");
+                        }
+                    }
+                    else if (theme == "2")
+                    {
+                        Console.WriteLine();
+                        Console.WriteLine("Willst du eine Erklärung dafür? (ja/nein)");
+                        string explanation = Console.ReadLine();
+                        if (explanation == "ja")
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Die einzigen 2 Karten die einen Spieler rausschicken, sind die rote und die blaue Karte.");
+                            validExplanation3 = true;
+                        }
+                        else if (explanation == "nein")
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Gut, dann machen wir weiter");
+                            validExplanation3 = true;
+                        }
+                        else
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Ungültige Antwort, versuche es erneut");
+                        }
+                    }
+                    else if (theme == "3")
+                    {
+                        Console.WriteLine();
+                        Console.WriteLine("Willst du eine Erklärung dafür? (ja/nein)");
+                        string explanation = Console.ReadLine();
+                        if (explanation == "ja")
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Wenn du in einer Weltkarte nach Italien suchst, dann kannst du erkennen, dass es wie einen Stiefel geformt ist.");
+                            validExplanation3 = true;
+                        }
+                        else if (explanation == "nein")
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Gut, dann machen wir weiter");
+                            validExplanation3 = true;
+                        }
+                        else
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Ungültige Antwort, versuche es erneut");
+                        }
+                    }
+                    else if (theme == "4")
+                    {
+                        Console.WriteLine();
+                        Console.WriteLine("Willst du eine Erklärung dafür? (ja/nein)");
+                        string explanation = Console.ReadLine();
+                        if (explanation == "ja")
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Das chemische Symbol ist (Au), da es vom Wort (Aurum) im Latein abgekürtzt wurde.");
+                            validExplanation3 = true;
+                        }
+                        else if (explanation == "nein")
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Gut, dann machen wir weiter");
+                            validExplanation3 = true;
+                        }
+                        else
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Ungültige Antwort, versuche es erneut");
+                        }
+                    }
+                    else if (theme == "5")
+                    {
+                        Console.WriteLine();
+                        Console.WriteLine("Willst du eine Erklärung dafür? (ja/nein)");
+                        string explanation = Console.ReadLine();
+                        if (explanation == "ja")
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Du multiplizierst die Länge mit der Breite um die quadratische Fläche zu bekommen. (8 * 5 = 40)");
+                            validExplanation3 = true;
+                        }
+                        else if (explanation == "nein")
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Gut, dann machen wir weiter");
+                            validExplanation3 = true;
+                        }
+                        else
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Ungültige Antwort, versuche es erneut");
+                        }
+                    }
+                }
             }
         }
 
@@ -1042,7 +1284,7 @@ if (difficulty == "1")
             //If - else schleife zum prüfen ob es korrekt ist. Zusammen mit eine While schleife damit es bei ungültige eingaben nochmals kommt.
             Console.WriteLine("Antworte von 1-4!");
             answer = Console.ReadLine();
-            if (answer == "1,2,3" && theme == "1")
+            if (answer == "1,2" && theme == "1")
             {
                 Console.WriteLine("Korrekt! Yuhuu!");
                 points++;
@@ -1096,6 +1338,127 @@ if (difficulty == "1")
                 else if (theme == "5")
                 {
                     Console.WriteLine("Die richtige Antwort waren die Nummern 1, 2 und 4");
+                }
+
+                // Lösung erklären.
+                bool validExplanation3 = false;
+                while (validExplanation3 == false)
+                {
+                    if (theme == "1")
+                    {
+                        Console.WriteLine();
+                        Console.WriteLine("Willst du eine Erklärung dafür? (ja/nein)");
+                        string explanation = Console.ReadLine();
+                        if (explanation == "ja")
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("HTML und Windows sind beide keine Programmiersprachen.");
+                            validExplanation3 = true;
+                        }
+                        else if (explanation == "nein")
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Gut, dann machen wir weiter");
+                            validExplanation3 = true;
+                        }
+                        else
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Ungültige Antwort, versuche es erneut.");
+                        }
+                    }
+                    else if (theme == "2")
+                    {
+                        Console.WriteLine();
+                        Console.WriteLine("Willst du eine Erklärung dafür? (ja/nein)");
+                        string explanation = Console.ReadLine();
+                        if (explanation == "ja")
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Der Schiedsrichter ist keine Position in Team. Er darf keinen Kontakt mit dem Ball machen.");
+                            validExplanation3 = true;
+                        }
+                        else if (explanation == "nein")
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Gut, dann machen wir weiter");
+                            validExplanation3 = true;
+                        }
+                        else
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Ungültige Antwort, versuche es erneut");
+                        }
+                    }
+                    else if (theme == "3")
+                    {
+                        Console.WriteLine();
+                        Console.WriteLine("Willst du eine Erklärung dafür? (ja/nein)");
+                        string explanation = Console.ReadLine();
+                        if (explanation == "ja")
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Japan und die Türkei liegen beide im Kontinent Asien.");
+                            validExplanation3 = true;
+                        }
+                        else if (explanation == "nein")
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Gut, dann machen wir weiter");
+                            validExplanation3 = true;
+                        }
+                        else
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Ungültige Antwort, versuche es erneut");
+                        }
+                    }
+                    else if (theme == "4")
+                    {
+                        Console.WriteLine();
+                        Console.WriteLine("Willst du eine Erklärung dafür? (ja/nein)");
+                        string explanation = Console.ReadLine();
+                        if (explanation == "ja")
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Luft und Wasser sind keine Elemente selber, sondern Verbindungen zwischen Elemente.");
+                            validExplanation3 = true;
+                        }
+                        else if (explanation == "nein")
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Gut, dann machen wir weiter");
+                            validExplanation3 = true;
+                        }
+                        else
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Ungültige Antwort, versuche es erneut");
+                        }
+                    }
+                    else if (theme == "5")
+                    {
+                        Console.WriteLine();
+                        Console.WriteLine("Willst du eine Erklärung dafür? (ja/nein)");
+                        string explanation = Console.ReadLine();
+                        if (explanation == "ja")
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Die Nummer 9 ist nicht durch 2 Teilbar.");
+                            validExplanation3 = true;
+                        }
+                        else if (explanation == "nein")
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Gut, dann machen wir weiter");
+                            validExplanation3 = true;
+                        }
+                        else
+                        {
+                            Console.WriteLine();
+                            Console.WriteLine("Ungültige Antwort, versuche es erneut");
+                        }
+                    }
                 }
             }
         }
@@ -1804,10 +2167,6 @@ else if (difficulty == "2")
             }
         }
     }
-}
-else if (difficulty == "3")
-{
-
 }
 
 
