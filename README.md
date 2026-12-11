@@ -93,6 +93,6 @@ Zuerst programmiere ich eine einfache Version. Danach möchte ich neue Funktione
 - Danach habe ich das Code im Allgemeinen analysiert, zum sehen ob es noch manche Sachen fehlen, oder ob es logische Fehler gibt.
 
 ## Arbeitspakete nächstes Mal
-- [ ] Ich erledige halb - Erledigte Arbeitspakete, die entstanden sind, als mein Laptop einmal kein Akku mehr hatte und das Programm nicht gespeichert hat.
-- [ ] Ich suche nach Schreibfehler in meinem Code. Ich schaue alle Fragen, mögliche Antworten, Lösungen und Begründungen durch, und korrigiere alle Schreibfehler. (Das geht etwa 2 Arbeitspakete.)
-- [ ] Ich mache letzte Modifizierungen an meinem Programm, bevor ich es dann zum letztes Mal austeste.
+- [ ] Ich erledige halb - Erledigte Arbeitspakete, die entstanden sind, als mein Laptop einmal kein Akku mehr hatte und das Programm nicht gespeichert hat. (Hausaufgabe)
+- [x] Ich suche nach Schreibfehler in meinem Code. Ich schaue alle Fragen, mögliche Antworten, Lösungen und Begründungen durch, und korrigiere alle Schreibfehler. (Das geht etwa 2 Arbeitspakete.)
+- [x] Ich Teste mein Programm nach Logische Fehlern, und führe mehrere Tests durch.
