@@ -93,6 +93,19 @@ Zuerst programmiere ich eine einfache Version. Danach möchte ich neue Funktione
 - Danach habe ich das Code im Allgemeinen analysiert, zum sehen ob es noch manche Sachen fehlen, oder ob es logische Fehler gibt.
 
 ## Arbeitspakete nächstes Mal
-- [ ] Ich erledige halb - Erledigte Arbeitspakete, die entstanden sind, als mein Laptop einmal kein Akku mehr hatte und das Programm nicht gespeichert hat. (Hausaufgabe)
+- [x] Ich erledige halb - Erledigte Arbeitspakete, die entstanden sind, als mein Laptop einmal kein Akku mehr hatte und das Programm nicht gespeichert hat. (Hausaufgabe)
 - [x] Ich suche nach Schreibfehler in meinem Code. Ich schaue alle Fragen, mögliche Antworten, Lösungen und Begründungen durch, und korrigiere alle Schreibfehler. (Das geht etwa 2 Arbeitspakete.)
 - [x] Ich Teste mein Programm nach Logische Fehlern, und führe mehrere Tests durch.
+
+
+## Arbeitspakete 18. December
+- [x] Ich vervollständige mein Projekt komplett und lasse keine Details weg.
+- [x] Ich Korrigiere wieder alle Fehler und schaue auf die Übersichtlichkeit des Programms.
+- [x] Ich Protokolliere alles über meinen Programm in ein anderes Word Dokument.
+- [x] Ich lasse andere mein Programm auszutesten damit ich Feedback bekommen kann.
+
+## Mögliche Verbesserungen
+- Ich habe manchmal Fragen genommen die zwei Mal vorgekommen sind. (Auf die Fragen aufpassen)
+- Wenn man das Programm ausführt und die Fragen beantwortet sind die Texte zu nahe aneinander. (Mehr abstand zwischen Zeilen)
+- Wenn man eine ungültige Eingabe bei der Stufen eingibt, endet das Programm, statt die Frage neu zu stellen.
+- Die Stufe 2 ist nicht viel schwerer als Stufe 1.
